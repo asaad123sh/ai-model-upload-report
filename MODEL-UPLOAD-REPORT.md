@@ -98,8 +98,10 @@ GitHub cannot store these files. It blocks any file over 100 MB, and Git LFS all
 ## Python environment: `UIIMG/.venv`
 
 - Python version: 3.10.11 (Windows)
-- Packages: 205
-- Read with `pip freeze` on 14 December 2026
+- Packages: 207 from `pip list`, 205 from `pip freeze` (`freeze` hides `pip` and `setuptools`)
+- Read with `pip freeze` and `pip list` on 14 December 2026
+
+The table below is the full package list. It starts with the 205 packages that both tools report. The last two rows are the two that only `pip list` reports.
 
 | # | Package | Version |
 |---|---|---|
@@ -308,6 +310,8 @@ GitHub cannot store these files. It blocks any file over 100 MB, and Git LFS all
 | 203 | wsproto | 1.3.2 |
 | 204 | yapf | 0.43.0 |
 | 205 | zipp | 4.1.0 |
+| 206 | pip | 23.0.1 |
+| 207 | setuptools | 65.5.0 |
 
 ## Licence note
 
