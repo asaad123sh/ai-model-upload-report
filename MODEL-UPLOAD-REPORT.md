@@ -2,27 +2,30 @@
 
 - **Hugging Face account:** [Asaad0090](https://huggingface.co/Asaad0090)
 - **Local root:** `D:\.Projs`
-- **Report date:** 14 December 2026, 02:34
-- **Repos planned:** 49
-- **Total size:** 128.6 GB
+- **Report date:** 14 December 2026, 02:55
+- **Status:** finished
+- **Model repos uploaded:** 21
+- **Size uploaded:** 69.9 GB
 - **Upload tool:** `hf` CLI (huggingface_hub 1.x), Xet storage
-- **Status at report time:** 15 uploaded, 1 uploading, 33 waiting
 
-GitHub cannot store these files. It blocks any file over 100 MB, and Git LFS allows only 2 GB per file and 10 GB free storage. The files here are 2 to 11 GB each. So the models go to Hugging Face, one repo per model.
+GitHub cannot store these files. It blocks any file over 100 MB, and Git LFS allows only 2 GB per file and 10 GB free storage. The files here are 2 to 11 GB each. So the models went to Hugging Face, one repo per model.
 
 ## Summary
 
 | Item | Value |
 |---|---|
-| Repos uploaded | 15 |
-| Repos uploading | 1 |
-| Repos waiting | 33 |
-| Repos failed | 0 |
-| Size uploaded | about 45 GB |
-| Size total | 128.6 GB |
-| Percent done | 30.6 % |
+| Model repos uploaded | 21 |
+| Size uploaded | 69.9 GB |
+| Percent done | 100 % |
+| Failed | 0 |
+| Extra LoRA repos that went online before the stop | 14 |
+| LoRA files skipped and kept on disk | 11 |
+| Models deleted from disk before upload | 3 |
+| Free space gained on `D:` | 57 GB |
 
 ## Uploaded models
+
+All 21 repos are public under https://huggingface.co/Asaad0090.
 
 | # | Repo | Size | Local path | Link |
 |---|---|---|---|---|
@@ -41,50 +44,63 @@ GitHub cannot store these files. It blocks any file over 100 MB, and Git LFS all
 | 13 | juggernautXL-ragnarok-2 | 6.6 GB | `UIIMG/Modles/juggernautXL_ragnarok_2.safetensors` | [link](https://huggingface.co/Asaad0090/juggernautXL-ragnarok-2) |
 | 14 | waiIllustriousSDXL-v130 | 6.5 GB | `UIIMG/Modles/waiIllustriousSDXL_v130.safetensors` | [link](https://huggingface.co/Asaad0090/waiIllustriousSDXL-v130) |
 | 15 | superPixelartXLMV1-v10 | 6.5 GB | `UIIMG/Modles/superPixelartXLMV1_v10.safetensors` | [link](https://huggingface.co/Asaad0090/superPixelartXLMV1-v10) |
-
-## Uploading now
-
-| # | Repo | Size | Local path | Link |
-|---|---|---|---|---|
 | 16 | Chroma1-HD-fp8mixed | 8.6 GB | `Flux/Models` | [link](https://huggingface.co/Asaad0090/Chroma1-HD-fp8mixed) |
-
-## Not uploaded yet
-
-| # | Repo | Size | Local path | Link |
-|---|---|---|---|---|
 | 17 | IP-Adapter-h94 | 13.7 GB | `UIIMG/Modles/IPAdapter/h94-IP-Adapter` | [link](https://huggingface.co/Asaad0090/IP-Adapter-h94) |
 | 18 | Goku-SSJ3-LoRA | 755.2 MB | `UIIMG/TraindesLoRA/Goku/ssj3` | [link](https://huggingface.co/Asaad0090/Goku-SSJ3-LoRA) |
 | 19 | Changli-LoRA | 628.1 MB | `UIIMG/TraindesLoRA/Changli` | [link](https://huggingface.co/Asaad0090/Changli-LoRA) |
 | 20 | WuwaAll-LoRA | 532.3 MB | `UIIMG/TraindesLoRA/WuwaAll` | [link](https://huggingface.co/Asaad0090/WuwaAll-LoRA) |
 | 21 | Glossy-Style-LoRA | 288.7 MB | `UIIMG/TraindesLoRA/Style/Glossy` | [link](https://huggingface.co/Asaad0090/Glossy-Style-LoRA) |
-| 22 | Peach-2.0-9B-8k-Roleplay | 16.4 GB | `UIIMG/AIGF/models/ClosedCharacter__Peach-2.0-9B-8k-Roleplay` | [link](https://huggingface.co/Asaad0090/Peach-2.0-9B-8k-Roleplay) |
-| 23 | Z-Image | 19.1 GB | `UIIMG/AIGF/models/Z-Image/Tongyi-MAI__Z-Image` | [link](https://huggingface.co/Asaad0090/Z-Image) |
-| 24 | ZImageTurbo | 21.2 GB | `zImage/Modle` | [link](https://huggingface.co/Asaad0090/ZImageTurbo) |
-| 25 | lora-Cantarella_v1.0_illustrious-000018 | 20.6 MB | `UIIMG/Modles/LoRa/Cantarella_v1.0_illustrious-000018.safetensors` | [link](https://huggingface.co/Asaad0090/lora-Cantarella_v1.0_illustrious-000018) |
-| 26 | lora-Lucilla | 20.6 MB | `UIIMG/Modles/LoRa/Lucilla.safetensors` | [link](https://huggingface.co/Asaad0090/lora-Lucilla) |
-| 27 | lora-PhoebeV1 | 217.9 MB | `UIIMG/Modles/LoRa/PhoebeV1.safetensors` | [link](https://huggingface.co/Asaad0090/lora-PhoebeV1) |
-| 28 | lora-ameathv1 | 20.6 MB | `UIIMG/Modles/LoRa/ameathv1.safetensors` | [link](https://huggingface.co/Asaad0090/lora-ameathv1) |
-| 29 | lora-ameathv2 | 20.6 MB | `UIIMG/Modles/LoRa/ameathv2.safetensors` | [link](https://huggingface.co/Asaad0090/lora-ameathv2) |
-| 30 | lora-augusta_wuthering_waves_ilxl_goofy | 54.8 MB | `UIIMG/Modles/LoRa/augusta_wuthering_waves_ilxl_goofy.safetensors` | [link](https://huggingface.co/Asaad0090/lora-augusta_wuthering_waves_ilxl_goofy) |
-| 31 | lora-buling_illustrious-000060 | 20.6 MB | `UIIMG/Modles/LoRa/buling_illustrious-000060.safetensors` | [link](https://huggingface.co/Asaad0090/lora-buling_illustrious-000060) |
-| 32 | lora-c1_iuno-wuthering-waves-_ilv1.0-xl | 40.9 MB | `UIIMG/Modles/LoRa/c1_iuno (wuthering waves)_ilv1.0-xl.safetensors` | [link](https://huggingface.co/Asaad0090/lora-c1_iuno-wuthering-waves-_ilv1.0-xl) |
-| 33 | lora-c1_roccia-wuthering-waves-_nbe11_xl | 40.9 MB | `UIIMG/Modles/LoRa/c1_roccia (wuthering waves)_nbe11_xl.safetensors` | [link](https://huggingface.co/Asaad0090/lora-c1_roccia-wuthering-waves-_nbe11_xl) |
-| 34 | lora-c_ciaccona-wuthering-waves-_ilv1.0_xl | 40.9 MB | `UIIMG/Modles/LoRa/c_ciaccona (wuthering waves)_ilv1.0_xl.safetensors` | [link](https://huggingface.co/Asaad0090/lora-c_ciaccona-wuthering-waves-_ilv1.0_xl) |
-| 35 | lora-c_phrolova_-wuthering_waves-_ilv1.0_xl | 40.9 MB | `UIIMG/Modles/LoRa/c_phrolova_(wuthering_waves)_ilv1.0_xl.safetensors` | [link](https://huggingface.co/Asaad0090/lora-c_phrolova_-wuthering_waves-_ilv1.0_xl) |
-| 36 | lora-chisa | 40.9 MB | `UIIMG/Modles/LoRa/chisa.safetensors` | [link](https://huggingface.co/Asaad0090/lora-chisa) |
-| 37 | lora-denia-black-v0.9-illustrious-000020 | 20.6 MB | `UIIMG/Modles/LoRa/denia-(black) v0.9 illustrious-000020.safetensors` | [link](https://huggingface.co/Asaad0090/lora-denia-black-v0.9-illustrious-000020) |
-| 38 | lora-galbrena_wuwa_ilxl_goofy | 54.8 MB | `UIIMG/Modles/LoRa/galbrena_wuwa_ilxl_goofy.safetensors` | [link](https://huggingface.co/Asaad0090/lora-galbrena_wuwa_ilxl_goofy) |
-| 39 | lora-hiyuki_wuwa | 217.9 MB | `UIIMG/Modles/LoRa/hiyuki_wuwa.safetensors` | [link](https://huggingface.co/Asaad0090/lora-hiyuki_wuwa) |
-| 40 | lora-hukie8ba | 20.6 MB | `UIIMG/Modles/LoRa/hukie8ba.safetensors` | [link](https://huggingface.co/Asaad0090/lora-hukie8ba) |
-| 41 | lora-katixiya_illustrious-000060 | 20.6 MB | `UIIMG/Modles/LoRa/katixiya_illustrious-000060.safetensors` | [link](https://huggingface.co/Asaad0090/lora-katixiya_illustrious-000060) |
-| 42 | lora-lupa-wuthering-waves-_Illustrious | 386.3 MB | `UIIMG/Modles/LoRa/lupa (wuthering waves)_Illustrious.safetensors` | [link](https://huggingface.co/Asaad0090/lora-lupa-wuthering-waves-_Illustrious) |
-| 43 | lora-lynae_wuthering_waves_ilxl_goofy | 54.8 MB | `UIIMG/Modles/LoRa/lynae_wuthering_waves_ilxl_goofy.safetensors` | [link](https://huggingface.co/Asaad0090/lora-lynae_wuthering_waves_ilxl_goofy) |
-| 44 | lora-shorekeeper_illustrious-000020 | 20.6 MB | `UIIMG/Modles/LoRa/shorekeeper_illustrious-000020.safetensors` | [link](https://huggingface.co/Asaad0090/lora-shorekeeper_illustrious-000020) |
-| 45 | lora-sigrika-v1.0_illustrious-000014 | 20.6 MB | `UIIMG/Modles/LoRa/sigrika v1.0_illustrious-000014.safetensors` | [link](https://huggingface.co/Asaad0090/lora-sigrika-v1.0_illustrious-000014) |
-| 46 | lora-xl-ill-cantarella-wuthering-waves-v1-000010 | 193.3 MB | `UIIMG/Modles/LoRa/xl-ill-cantarella(wuthering waves)-v1-000010.safetensors` | [link](https://huggingface.co/Asaad0090/lora-xl-ill-cantarella-wuthering-waves-v1-000010) |
-| 47 | lora-zani-wuthering-waves-v2-000010 | 145.1 MB | `UIIMG/Modles/LoRa/zani(wuthering waves)-v2-000010.safetensors` | [link](https://huggingface.co/Asaad0090/lora-zani-wuthering-waves-v2-000010) |
-| 48 | lora-zani-WuWa | 162.6 MB | `UIIMG/Modles/LoRa/zani-WuWa.safetensors` | [link](https://huggingface.co/Asaad0090/lora-zani-WuWa) |
-| 49 | sdxl-lora-test2 | 44.5 MB | `UIIMG/TraindesLoRA/TEST2` | [link](https://huggingface.co/Asaad0090/sdxl-lora-test2) |
+
+## Extra LoRA repos that went online before the stop
+
+These 14 small repos finished before the LoRA upload was stopped. They are public and they are not part of the 21 above.
+
+| # | Repo | Size | Link |
+|---|---|---|---|
+| 1 | lora-Cantarella_v1.0_illustrious-000018 | 20.6 MB | [link](https://huggingface.co/Asaad0090/lora-Cantarella_v1.0_illustrious-000018) |
+| 2 | lora-Lucilla | 20.6 MB | [link](https://huggingface.co/Asaad0090/lora-Lucilla) |
+| 3 | lora-PhoebeV1 | 217.9 MB | [link](https://huggingface.co/Asaad0090/lora-PhoebeV1) |
+| 4 | lora-ameathv1 | 20.6 MB | [link](https://huggingface.co/Asaad0090/lora-ameathv1) |
+| 5 | lora-ameathv2 | 20.6 MB | [link](https://huggingface.co/Asaad0090/lora-ameathv2) |
+| 6 | lora-augusta_wuthering_waves_ilxl_goofy | 54.8 MB | [link](https://huggingface.co/Asaad0090/lora-augusta_wuthering_waves_ilxl_goofy) |
+| 7 | lora-buling_illustrious-000060 | 20.6 MB | [link](https://huggingface.co/Asaad0090/lora-buling_illustrious-000060) |
+| 8 | lora-c1_iuno-wuthering-waves-_ilv1.0-xl | 40.9 MB | [link](https://huggingface.co/Asaad0090/lora-c1_iuno-wuthering-waves-_ilv1.0-xl) |
+| 9 | lora-c1_roccia-wuthering-waves-_nbe11_xl | 40.9 MB | [link](https://huggingface.co/Asaad0090/lora-c1_roccia-wuthering-waves-_nbe11_xl) |
+| 10 | lora-c_ciaccona-wuthering-waves-_ilv1.0_xl | 40.9 MB | [link](https://huggingface.co/Asaad0090/lora-c_ciaccona-wuthering-waves-_ilv1.0_xl) |
+| 11 | lora-c_phrolova_-wuthering_waves-_ilv1.0_xl | 40.9 MB | [link](https://huggingface.co/Asaad0090/lora-c_phrolova_-wuthering_waves-_ilv1.0_xl) |
+| 12 | lora-chisa | 40.9 MB | [link](https://huggingface.co/Asaad0090/lora-chisa) |
+| 13 | lora-denia-black-v0.9-illustrious-000020 | 20.6 MB | [link](https://huggingface.co/Asaad0090/lora-denia-black-v0.9-illustrious-000020) |
+| 14 | lora-galbrena_wuwa_ilxl_goofy | 54.8 MB | [link](https://huggingface.co/Asaad0090/lora-galbrena_wuwa_ilxl_goofy) |
+
+## LoRAs skipped by request
+
+These files were not uploaded. They are still on your disk, unchanged.
+
+| # | File | Size | Local path |
+|---|---|---|---|
+| 1 | hiyuki_wuwa.safetensors | 217.9 MB | `UIIMG/Modles/LoRa/hiyuki_wuwa.safetensors` |
+| 2 | hukie8ba.safetensors | 20.6 MB | `UIIMG/Modles/LoRa/hukie8ba.safetensors` |
+| 3 | katixiya_illustrious-000060.safetensors | 20.6 MB | `UIIMG/Modles/LoRa/katixiya_illustrious-000060.safetensors` |
+| 4 | lupa (wuthering waves)_Illustrious.safetensors | 386.3 MB | `UIIMG/Modles/LoRa/lupa (wuthering waves)_Illustrious.safetensors` |
+| 5 | lynae_wuthering_waves_ilxl_goofy.safetensors | 54.8 MB | `UIIMG/Modles/LoRa/lynae_wuthering_waves_ilxl_goofy.safetensors` |
+| 6 | shorekeeper_illustrious-000020.safetensors | 20.6 MB | `UIIMG/Modles/LoRa/shorekeeper_illustrious-000020.safetensors` |
+| 7 | sigrika v1.0_illustrious-000014.safetensors | 20.6 MB | `UIIMG/Modles/LoRa/sigrika v1.0_illustrious-000014.safetensors` |
+| 8 | xl-ill-cantarella(wuthering waves)-v1-000010.safetensors | 193.3 MB | `UIIMG/Modles/LoRa/xl-ill-cantarella(wuthering waves)-v1-000010.safetensors` |
+| 9 | zani(wuthering waves)-v2-000010.safetensors | 145.1 MB | `UIIMG/Modles/LoRa/zani(wuthering waves)-v2-000010.safetensors` |
+| 10 | zani-WuWa.safetensors | 162.6 MB | `UIIMG/Modles/LoRa/zani-WuWa.safetensors` |
+| 11 | TEST2 folder (sdxl-lora-test2) | 44.5 MB | `UIIMG/TraindesLoRA/TEST2` |
+
+## Models deleted from disk
+
+You asked to remove these three. I deleted only the weight files. Every `.json`, `.md`, `.py` and folder structure is still there.
+
+| Model | Weights removed | Folder size now |
+|---|---|---|
+| Peach-2.0-9B-8k-Roleplay | 4 safetensors files, 16.4 GB | 4 MB |
+| Z-Image (Tongyi-MAI) | 6 safetensors files, 19.1 GB | 24 MB |
+| ZImageTurbo (`zImage/Modle`) | 4 safetensors files, 21.2 GB | 12 MB |
+
+Total freed: about 57 GB. Free space on `D:` is now 351 GB.
 
 ## Folders that were not uploaded
 
